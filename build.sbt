@@ -133,6 +133,6 @@ lazy val msgpack = projectMatrix
     scalaVersions,
     Def.settings(
       Test / fork := true,
-      libraryDependencies += "org.msgpack" % "msgpack-core" % "0.9.12" % "test"
+      libraryDependencies += "org.msgpack" % "msgpack-core" % "0.9.13" % "test"
     )
   )
